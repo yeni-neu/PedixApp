@@ -1,0 +1,38 @@
+{
+  "name": "pedix-api",
+  "version": "1.0.0",
+  "description": "API REST tipo PedixApp para gestión de menú, comandas de restaurante y notificaciones de pedidos en Node.js con ESM, MongoDB Atlas, JWT en cookies HTTPOnly y Swagger.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "esm",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "httponly-cookie",
+    "swagger",
+    "rest-api",
+    "pedixapp"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
