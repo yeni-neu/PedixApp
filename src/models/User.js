@@ -36,6 +36,16 @@ const userSchema = new mongoose.Schema(
       type: String,
       trim: true,
       default: '',
+      validate: {
+        validator(value) {
+          if (!value) return true;
+          const hasValidChars = /^\+?[\d\s()-]{6,20}$/.test(value);
+          const digitCount = value.replace(/\D/g, '').length;
+          return hasValidChars && digitCount >= 6;
+        },
+        message:
+          'El teléfono solo puede contener números y símbolos (+, -, espacios, paréntesis), con al menos 6 dígitos.',
+      },
     },
     address: {
       type: String,
