@@ -161,7 +161,7 @@ const options = {
       },
     },
   },
-  apis: [path.resolve(__dirname, '../routes/*.js')],
+  apis: [path.resolve(__dirname, '../routes/*.js').replaceAll('\\', '/')],
 };
 
 export const swaggerSpec = swaggerJsdoc(options);
